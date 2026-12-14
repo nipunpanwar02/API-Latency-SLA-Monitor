@@ -1,0 +1,10 @@
+[
+  {"id": "1", "endpoint": "/v1/payments", "type": "sla_breach",
+   "max_ms": 300, "consecutive_days": 2, "cooldown_days": 3},
+  {"id": "2", "endpoint": "/v1/orders", "type": "pct_spike",
+   "window_days": 5, "increase_pct": 25, "min_baseline_ms": 200},
+  {"id": "3", "endpoint": "/v1/payments", "type": "error_budget_burn",
+   "window_days": 7, "max_avg_error_rate": 0.015},
+  {"id": "4", "endpoint": "/v1/orders", "type": "p95_volatility",
+   "window_days": 4, "max_range_ms": 120}
+]

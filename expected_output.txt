@@ -1,0 +1,4 @@
+2026-09-03 1 /v1/payments sla_breach > 300ms (2d)
+2026-09-06 2 /v1/orders pct_spike >= 25% (5d)
+2026-09-07 3 /v1/payments error_budget_burn > 0.015 (7d)
+2026-09-09 4 /v1/orders p95_volatility > 120ms (4d)
